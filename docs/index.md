@@ -1,36 +1,33 @@
 # Miscellaneous Statistics Scripts (R)
 
-A collection of R scripts for statistical analysis. Unlike a single R package with one unified interface, this repository is a toolbox: individual scripts may address different tasks and may have different input requirements and dependencies.
+A small collection of R scripts for statistical analysis. Unlike an R package with one unified interface, this repository is a toolbox: individual scripts have their own inputs, dependencies, and assumptions.
 
 [Browse scripts and project history](https://github.com/mrhunsaker/Misc_Statistics_Scripts_R)
 
+## Current inventory
+
+The current repository root contains one standalone script:
+
+- `pcor.r` — partial-correlation estimation with one or more control variables. Its public wrapper is `pcor.test()`; see the [partial-correlation guide](partial-correlation.md).
+
+This inventory is based on the current root tree. Update this page when additional scripts are added.
+
 ## Before running a script
 
-1. Browse the repository and select the script relevant to the analysis.
-2. Read the script's header comments and inspect the data-loading section.
-3. Identify required packages and input file formats.
-4. Work on a copy of the data and set the working directory or file paths explicitly.
-5. Run the script on a small test dataset before using it for a full analysis.
+1. Read the script's header comments and inspect its data-handling code.
+2. Identify required packages and expected input types.
+3. Work on a copy of the data and set file paths explicitly.
+4. Run a small, known-answer example before analyzing a full dataset.
+5. Inspect the returned estimates and diagnostics rather than relying only on a p-value.
 
-There is no single installation command or common input schema documented for the entire collection. Install packages required by the particular script, rather than assuming every script uses the same dependencies.
+## Reproducibility and statistical review
 
-## Reproducible analysis
+For each analysis, retain the script version, R version, package versions, input-data description, and parameters. Review missing-data handling, numerical stability, sample size, and method assumptions. A script's successful execution does not establish that its statistical method is appropriate.
 
-For each analysis, retain the script version, R version, package versions, input-data description, and any parameters or manual edits. Where a script writes output files, verify the destination path and avoid overwriting source data. Review statistical assumptions and output interpretation independently; a script's successful execution does not establish that a method is appropriate for a particular research question.
+The current `pcor.test()` implementation uses an asymptotic normal approximation for its reported p-value and has specific missing-data behavior; consult the method notes before interpreting inferential output.
 
 ## Extending the collection
 
-When adding a script, include a concise header describing its purpose, expected inputs, required packages, outputs, and a minimal example. Prefer explicit file paths or clearly documented working-directory assumptions. Keep data separate from reusable code unless the data are intentionally included as a small reproducible example.
+When adding a script, include a header describing its purpose, expected inputs, required packages, outputs, and a minimal example. Keep reusable code separate from private or identifiable data. Add a corresponding documentation page and update the inventory above.
 
-For questions about a specific analysis, open an [issue](https://github.com/mrhunsaker/Misc_Statistics_Scripts_R/issues) and identify the script filename, R version, package versions, example input structure, and error message.
-
-## Documented scripts
-
-- [Partial correlation utility](partial-correlation.md) — `pcor.test()`, its arguments, output, and missing-data behavior.
-- [Script collection](https://github.com/mrhunsaker/Misc_Statistics_Scripts_R)
-
-
-## Documented scripts
-
-- [Partial correlation utility](partial-correlation.md) — `pcor.test()`, its arguments, output, and missing-data behavior.
-- [Script collection](https://github.com/mrhunsaker/Misc_Statistics_Scripts_R)
+For a reproducibility issue, include the script filename, R version, package versions, example input structure, and error message.
