@@ -28,3 +28,9 @@ For questions about a specific analysis, open an [issue](https://github.com/mrhu
 
 - [Partial correlation utility](partial-correlation.md) — `pcor.test()`, its arguments, output, and missing-data behavior.
 - [Script collection](https://github.com/mrhunsaker/Misc_Statistics_Scripts_R)
+
+
+## Documented scripts
+
+- [Partial correlation utility](partial-correlation.md) — `pcor.test()`, its arguments, output, and missing-data behavior.
+- [Script collection](https://github.com/mrhunsaker/Misc_Statistics_Scripts_R)
