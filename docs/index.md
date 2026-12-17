@@ -23,3 +23,8 @@ For each analysis, retain the script version, R version, package versions, input
 When adding a script, include a concise header describing its purpose, expected inputs, required packages, outputs, and a minimal example. Prefer explicit file paths or clearly documented working-directory assumptions. Keep data separate from reusable code unless the data are intentionally included as a small reproducible example.
 
 For questions about a specific analysis, open an [issue](https://github.com/mrhunsaker/Misc_Statistics_Scripts_R/issues) and identify the script filename, R version, package versions, example input structure, and error message.
+
+## Documented scripts
+
+- [Partial correlation utility](partial-correlation.md) — `pcor.test()`, its arguments, output, and missing-data behavior.
+- [Script collection](https://github.com/mrhunsaker/Misc_Statistics_Scripts_R)
