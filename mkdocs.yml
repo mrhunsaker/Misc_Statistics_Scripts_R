@@ -1,0 +1,5 @@
+site_name: Misc_Statistics_Scripts_R
+site_url: https://mrhunsaker.github.io/Misc_Statistics_Scripts_R/
+repo_url: https://github.com/mrhunsaker/Misc_Statistics_Scripts_R
+theme:
+  name: catppuccin
